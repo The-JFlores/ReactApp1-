@@ -1,0 +1,22 @@
+
+
+/* Main container styling */
+.container {
+  padding: 20px;
+  font-family: Arial, sans-serif;
+  text-align: center;
+}
+
+/* Button container */
+.buttons {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+/* Button styling */
+button {
+  padding: 8px 16px;
+  cursor: pointer;
+}
